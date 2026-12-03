@@ -1,22 +1,20 @@
-# Omar Shokry
+<div align="center">
 
-**Frontend Developer | React.js**
-Riyadh, Saudi Arabia
+<img src="https://raw.githubusercontent.com/omarshokry11/omarshokry11/main/assets/banner.svg" alt="Omar Shokry - Frontend Developer" width="100%">
 
-I build responsive, bilingual (Arabic/English) web applications and admin dashboards with React.js, Next.js and TypeScript. Currently a Front-End Developer at Beyonex IT.
+<a href="https://www.linkedin.com/in/omar-shokry-1a93b2214/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://portfolio-blush-beta-99.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="mailto:omarshokry238@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-## Tech Stack
+</div>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![SASS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+## About
+
+I build responsive, bilingual (Arabic/English) web applications and admin dashboards with React.js, Next.js and TypeScript. Currently a Front-End Developer at Beyonex IT in Riyadh, Saudi Arabia.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/omarshokry11/omarshokry11/main/assets/skills.svg" alt="Tech stack: React.js, Next.js, TypeScript, JavaScript, Redux Toolkit, Tailwind CSS, Bootstrap, SASS, i18next, REST APIs, Git, Vite" width="100%">
+</div>
 
 ## What I Do
 
@@ -45,7 +43,3 @@ I build responsive, bilingual (Arabic/English) web applications and admin dashbo
 | Newspaper | News website with news, blog and contact pages | React, Redux, Axios, Bootstrap RTL | [Live](https://newspaper-delta.vercel.app) / [Code](https://github.com/omarshokry11/newspaper) |
 | Furnish | Furniture store website | React, Redux, Axios, React Bootstrap | [Live](https://furnish-ebon.vercel.app) / [Code](https://github.com/omarshokry11/furnish) |
 | Simple House | Restaurant website | React, Redux, Axios, React Bootstrap | [Live](https://simple-house-seven.vercel.app) / [Code](https://github.com/omarshokry11/simple_house) |
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/omar-shokry-1a93b2214/) | [Portfolio](https://portfolio-blush-beta-99.vercel.app/) | omarshokry238@gmail.com
